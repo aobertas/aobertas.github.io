@@ -1587,6 +1587,14 @@ button {
 				background-color: rgba(255, 255, 255, 0.175);
 			}
 
+			#main article p {
+				margin-bottom: 1em;
+			}
+
+			#main article ul {
+				margin-top: -1em;
+			}
+
 	@media screen and (max-width: 736px) {
 
 		#main article {
@@ -1610,6 +1618,15 @@ button {
 		}
 
 	}
+
+
+/*p {
+  margin-bottom: 4px;  Adjust to your preferred spacing 
+}
+
+ul, ol {
+  margin-top: 4px;
+}*/
 
 /* Footer */
 
